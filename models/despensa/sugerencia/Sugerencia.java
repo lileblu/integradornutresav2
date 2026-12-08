@@ -43,7 +43,7 @@ public class Sugerencia {
         this.despensa = despensa;
     }
 
-    // Getters y Setters
+    
     public UUID getId() {
         return id;
     }
