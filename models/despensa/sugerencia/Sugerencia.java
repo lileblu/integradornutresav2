@@ -30,11 +30,11 @@ public class Sugerencia {
     @JsonBackReference(value = "despensa-sugerencia")
     private Despensa despensa;
 
-    // Constructor vacío obligatorio para JPA
+   
     public Sugerencia() {
     }
 
-    // Constructor con parámetros (sin id, ya que lo genera JPA automáticamente)
+    
     public Sugerencia(LocalDateTime fechaGeneracion, Double porcentajeCoincidencia, Boolean aceptada, UUID idReceta, Despensa despensa) {
         this.fechaGeneracion = fechaGeneracion;
         this.porcentajeCoincidencia = porcentajeCoincidencia;
