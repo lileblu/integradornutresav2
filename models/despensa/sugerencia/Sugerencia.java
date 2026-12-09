@@ -14,7 +14,7 @@ public class Sugerencia {
     private UUID id;
 
     @Column(name = "fecha_generacion", nullable = false)
-    private LocalDateTime fechaGeneracion;
+    private LocalDateTime fechaGeneración;
 
     @Column(name = "porcentaje_coincidencia", nullable = false)
     private Double porcentajeCoincidencia;
@@ -35,8 +35,8 @@ public class Sugerencia {
     }
 
     
-    public Sugerencia(LocalDateTime fechaGeneracion, Double porcentajeCoincidencia, Boolean aceptada, UUID idReceta, Despensa despensa) {
-        this.fechaGeneracion = fechaGeneracion;
+    public Sugerencia(LocalDateTime fechaGeneración, Double porcentajeCoincidencia, Boolean aceptada, UUID idReceta, Despensa despensa) {
+        this.fechaGeneración = fechaGeneración;
         this.porcentajeCoincidencia = porcentajeCoincidencia;
         this.aceptada = aceptada;
         this.idReceta = idReceta;
@@ -52,12 +52,12 @@ public class Sugerencia {
         this.id = id;
     }
 
-    public LocalDateTime getFechaGeneracion() {
-        return fechaGeneracion;
+    public LocalDateTime getFechaGeneración() {
+        return fechaGeneración;
     }
 
-    public void setFechaGeneracion(LocalDateTime fechaGeneracion) {
-        this.fechaGeneracion = fechaGeneracion;
+    public void setFechaGeneración(LocalDateTime fechaGeneración) {
+        this.fechaGeneración = fechaGeneración;
     }
 
     public Double getPorcentajeCoincidencia() {
